@@ -1,5 +1,7 @@
 # Anshika Rana
 
+<img align="right" width="230" alt="Anshika Rana" src="https://raw.githubusercontent.com/marketing-portfolio/marketing-portfolio/main/anshika-rana.png">
+
 **Marketer.** I find the human truth behind the brand, then build the thing that tests it.
 
 Most marketers don't keep a GitHub. I do, because I got tired of writing decks about ideas I could just ship instead. Everything here starts with a question about why people behave the way they do.
