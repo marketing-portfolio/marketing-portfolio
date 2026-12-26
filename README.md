@@ -1,6 +1,6 @@
 # Anshika Rana
 
-<img align="right" width="230" alt="Anshika Rana" src="https://raw.githubusercontent.com/marketing-portfolio/marketing-portfolio/main/anshika-rana.png">
+<p align="center"><img width="220" alt="Anshika Rana" src="https://raw.githubusercontent.com/marketing-portfolio/marketing-portfolio/main/anshika-rana.png"></p>
 
 **Marketer.** I find the human truth behind the brand, then build the thing that tests it.
 
